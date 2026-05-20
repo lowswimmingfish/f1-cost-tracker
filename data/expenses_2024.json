@@ -1,0 +1,183 @@
+[
+  {
+    "id": "e001",
+    "team_id": "red_bull",
+    "race_id": "r01",
+    "category": "race_operations",
+    "amount": 3200000,
+    "description": "Bahrain GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e002",
+    "team_id": "red_bull",
+    "race_id": "r01",
+    "category": "crash_damage",
+    "amount": 180000,
+    "description": "Bahrain GP - Perez 프론트윙 손상",
+    "source": "reported",
+    "source_url": "https://www.therage.net"
+  },
+  {
+    "id": "e003",
+    "team_id": "ferrari",
+    "race_id": "r01",
+    "category": "race_operations",
+    "amount": 3100000,
+    "description": "Bahrain GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e004",
+    "team_id": "mercedes",
+    "race_id": "r01",
+    "category": "race_operations",
+    "amount": 3050000,
+    "description": "Bahrain GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e005",
+    "team_id": "mclaren",
+    "race_id": "r01",
+    "category": "race_operations",
+    "amount": 2800000,
+    "description": "Bahrain GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e006",
+    "team_id": "red_bull",
+    "race_id": "r03",
+    "category": "race_operations",
+    "amount": 3200000,
+    "description": "Australian GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e007",
+    "team_id": "red_bull",
+    "race_id": "r03",
+    "category": "crash_damage",
+    "amount": 1500000,
+    "description": "Australian GP - Verstappen 리타이어 (서스펜션 고장), 파워트레인 포함",
+    "source": "reported"
+  },
+  {
+    "id": "e008",
+    "team_id": "ferrari",
+    "race_id": "r03",
+    "category": "race_operations",
+    "amount": 3100000,
+    "description": "Australian GP - 기본 레이스 운영비 (Sainz 우승)",
+    "source": "estimated"
+  },
+  {
+    "id": "e009",
+    "team_id": "mercedes",
+    "race_id": "r03",
+    "category": "crash_damage",
+    "amount": 850000,
+    "description": "Australian GP - Hamilton SC 접촉으로 인한 리어 손상",
+    "source": "reported"
+  },
+  {
+    "id": "e010",
+    "team_id": "mclaren",
+    "race_id": "r03",
+    "category": "crash_damage",
+    "amount": 1200000,
+    "description": "Australian GP - Norris 사이드팟 & 기어박스 손상",
+    "source": "reported"
+  },
+  {
+    "id": "e011",
+    "team_id": "red_bull",
+    "race_id": "r12",
+    "category": "race_operations",
+    "amount": 3200000,
+    "description": "British GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e012",
+    "team_id": "red_bull",
+    "race_id": "r12",
+    "category": "crash_damage",
+    "amount": 2800000,
+    "description": "British GP - Verstappen 심각한 충돌 (모노코크 점검 포함)",
+    "source": "reported"
+  },
+  {
+    "id": "e013",
+    "team_id": "ferrari",
+    "race_id": "r12",
+    "category": "race_operations",
+    "amount": 3100000,
+    "description": "British GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e014",
+    "team_id": "mercedes",
+    "race_id": "r12",
+    "category": "race_operations",
+    "amount": 3050000,
+    "description": "British GP - 기본 레이스 운영비 (Hamilton 우승)",
+    "source": "estimated"
+  },
+  {
+    "id": "e015",
+    "team_id": "mclaren",
+    "race_id": "r12",
+    "category": "crash_damage",
+    "amount": 650000,
+    "description": "British GP - Piastri 프론트윙 손상",
+    "source": "reported"
+  },
+  {
+    "id": "e016",
+    "team_id": "haas",
+    "race_id": "r11",
+    "category": "crash_damage",
+    "amount": 2100000,
+    "description": "Austrian GP Sprint - Hulkenberg & Magnussen 다중 충돌",
+    "source": "reported"
+  },
+  {
+    "id": "e017",
+    "team_id": "alpine",
+    "race_id": "r11",
+    "category": "crash_damage",
+    "amount": 1300000,
+    "description": "Austrian GP - Gasly 배리어 충돌 (차체 전면 손상)",
+    "source": "reported"
+  },
+  {
+    "id": "e018",
+    "team_id": "mclaren",
+    "race_id": "r06",
+    "category": "race_operations",
+    "amount": 2900000,
+    "description": "Miami GP - 기본 레이스 운영비 (Norris 첫 우승)",
+    "source": "estimated"
+  },
+  {
+    "id": "e019",
+    "team_id": "red_bull",
+    "race_id": "r06",
+    "category": "race_operations",
+    "amount": 3200000,
+    "description": "Miami GP - 기본 레이스 운영비",
+    "source": "estimated"
+  },
+  {
+    "id": "e020",
+    "team_id": "rb",
+    "race_id": "r17",
+    "category": "crash_damage",
+    "amount": 1800000,
+    "description": "Azerbaijan GP - Ricciardo 장벽 충돌, 대규모 수리",
+    "source": "reported"
+  }
+]

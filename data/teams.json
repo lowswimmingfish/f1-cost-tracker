@@ -1,0 +1,92 @@
+[
+  {
+    "id": "red_bull",
+    "name": "Oracle Red Bull Racing",
+    "short_name": "Red Bull",
+    "color": "#3671C6",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "ferrari",
+    "name": "Scuderia Ferrari HP",
+    "short_name": "Ferrari",
+    "color": "#E8002D",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "mercedes",
+    "name": "Mercedes-AMG Petronas Formula One Team",
+    "short_name": "Mercedes",
+    "color": "#27F4D2",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren Mastercard F1 Team",
+    "short_name": "McLaren",
+    "color": "#FF8000",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "aston_martin",
+    "name": "Aston Martin Aramco F1 Team",
+    "short_name": "Aston Martin",
+    "color": "#229971",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "alpine",
+    "name": "BWT Alpine Formula One Team",
+    "short_name": "Alpine",
+    "color": "#FF87BC",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "williams",
+    "name": "Williams Racing",
+    "short_name": "Williams",
+    "color": "#64C4FF",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "racing_bulls",
+    "name": "Visa Cash App Racing Bulls Formula One Team",
+    "short_name": "Racing Bulls",
+    "color": "#6692FF",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "haas",
+    "name": "TGR Haas F1 Team",
+    "short_name": "Haas",
+    "color": "#B6BABD",
+    "base_cost_cap": 215000000,
+    "season": 2026
+  },
+  {
+    "id": "audi",
+    "name": "Audi F1 Team Sauber",
+    "short_name": "Audi",
+    "color": "#C0C0C0",
+    "base_cost_cap": 215000000,
+    "season": 2026,
+    "note": "스위스 기반 팀으로 OECD 임금 데이터 기반 비용 오프셋 적용"
+  },
+  {
+    "id": "cadillac",
+    "name": "Cadillac F1 Team",
+    "short_name": "Cadillac",
+    "color": "#C9A84C",
+    "base_cost_cap": 215000000,
+    "season": 2026,
+    "note": "2026 신규 참가팀"
+  }
+]

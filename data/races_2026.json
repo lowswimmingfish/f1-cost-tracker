@@ -1,0 +1,23 @@
+[
+  { "id": "r01", "season": 2026, "round": 1,  "name": "Australian Grand Prix",     "circuit": "Albert Park Circuit",              "country": "AU", "date": "2026-03-08", "has_sprint": false },
+  { "id": "r02", "season": 2026, "round": 2,  "name": "Chinese Grand Prix",        "circuit": "Shanghai International Circuit",   "country": "CN", "date": "2026-03-15", "has_sprint": true  },
+  { "id": "r03", "season": 2026, "round": 3,  "name": "Japanese Grand Prix",       "circuit": "Suzuka International Racing Course","country": "JP", "date": "2026-03-29", "has_sprint": false },
+  { "id": "r04", "season": 2026, "round": 4,  "name": "Miami Grand Prix",          "circuit": "Miami International Autodrome",    "country": "US", "date": "2026-05-03", "has_sprint": true  },
+  { "id": "r05", "season": 2026, "round": 5,  "name": "Canadian Grand Prix",       "circuit": "Circuit Gilles Villeneuve",        "country": "CA", "date": "2026-05-24", "has_sprint": true  },
+  { "id": "r06", "season": 2026, "round": 6,  "name": "Monaco Grand Prix",         "circuit": "Circuit de Monaco",               "country": "MC", "date": "2026-06-07", "has_sprint": false },
+  { "id": "r07", "season": 2026, "round": 7,  "name": "Spanish Grand Prix",        "circuit": "MADRING (Madrid Street Circuit)",  "country": "ES", "date": "2026-06-13", "has_sprint": false },
+  { "id": "r08", "season": 2026, "round": 8,  "name": "Austrian Grand Prix",       "circuit": "Red Bull Ring",                   "country": "AT", "date": "2026-06-28", "has_sprint": false },
+  { "id": "r09", "season": 2026, "round": 9,  "name": "British Grand Prix",        "circuit": "Silverstone Circuit",             "country": "GB", "date": "2026-07-05", "has_sprint": true  },
+  { "id": "r10", "season": 2026, "round": 10, "name": "Belgian Grand Prix",        "circuit": "Circuit de Spa-Francorchamps",    "country": "BE", "date": "2026-07-19", "has_sprint": false },
+  { "id": "r11", "season": 2026, "round": 11, "name": "Hungarian Grand Prix",      "circuit": "Hungaroring",                     "country": "HU", "date": "2026-07-26", "has_sprint": false },
+  { "id": "r12", "season": 2026, "round": 12, "name": "Dutch Grand Prix",          "circuit": "Circuit Zandvoort",               "country": "NL", "date": "2026-08-23", "has_sprint": true  },
+  { "id": "r13", "season": 2026, "round": 13, "name": "Italian Grand Prix",        "circuit": "Autodromo Nazionale Monza",       "country": "IT", "date": "2026-09-06", "has_sprint": false },
+  { "id": "r14", "season": 2026, "round": 14, "name": "Azerbaijan Grand Prix",     "circuit": "Baku City Circuit",               "country": "AZ", "date": "2026-09-26", "has_sprint": false },
+  { "id": "r15", "season": 2026, "round": 15, "name": "Singapore Grand Prix",      "circuit": "Marina Bay Street Circuit",       "country": "SG", "date": "2026-10-11", "has_sprint": true  },
+  { "id": "r16", "season": 2026, "round": 16, "name": "United States Grand Prix",  "circuit": "Circuit of the Americas",         "country": "US", "date": "2026-10-25", "has_sprint": false },
+  { "id": "r17", "season": 2026, "round": 17, "name": "Mexico City Grand Prix",    "circuit": "Autodromo Hermanos Rodriguez",     "country": "MX", "date": "2026-11-01", "has_sprint": false },
+  { "id": "r18", "season": 2026, "round": 18, "name": "São Paulo Grand Prix",      "circuit": "Autodromo Jose Carlos Pace",      "country": "BR", "date": "2026-11-08", "has_sprint": false },
+  { "id": "r19", "season": 2026, "round": 19, "name": "Las Vegas Grand Prix",      "circuit": "Las Vegas Strip Circuit",         "country": "US", "date": "2026-11-21", "has_sprint": false },
+  { "id": "r20", "season": 2026, "round": 20, "name": "Qatar Grand Prix",          "circuit": "Lusail International Circuit",    "country": "QA", "date": "2026-11-29", "has_sprint": false },
+  { "id": "r21", "season": 2026, "round": 21, "name": "Abu Dhabi Grand Prix",      "circuit": "Yas Marina Circuit",              "country": "AE", "date": "2026-12-06", "has_sprint": false }
+]
