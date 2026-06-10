@@ -20,7 +20,7 @@ export function TeamCard({ team, rank }: Props) {
           borderLeftWidth: "3px",
         }}
       >
-        {/* 헤더 */}
+        {/* Header */}
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-3">
             <span className="text-xs font-mono w-5 text-center" style={{ color: "#6b7280" }}>
@@ -32,17 +32,24 @@ export function TeamCard({ team, rank }: Props) {
             />
             <span className="font-semibold text-sm">{team.short_name}</span>
           </div>
-          <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.05)", color: "#9ca3af" }}>
-            {formatUSD(team.total_spent, true)} 지출
-          </span>
+          <div className="flex items-center gap-1.5">
+            <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.05)", color: "#9ca3af" }}>
+              {formatUSD(team.cap_spent, true)} spent
+            </span>
+            {team.total_spent > team.cap_spent && (
+              <span className="text-xs px-1.5 py-0.5 rounded-full" style={{ backgroundColor: "rgba(16,185,129,0.1)", color: "#10b981" }}>
+                +{formatUSD(team.total_spent - team.cap_spent, true)} excl.
+              </span>
+            )}
+          </div>
         </div>
 
-        {/* 프로그레스 바 */}
-        <CostCapBar spent={team.total_spent} cap={team.base_cost_cap} color={team.color} />
+        {/* Progress bar (based on cap_spent) */}
+        <CostCapBar spent={team.cap_spent} cap={team.base_cost_cap} color={team.color} />
 
-        {/* 캡 정보 */}
+        {/* Cap info */}
         <div className="mt-2 text-xs" style={{ color: "#6b7280" }}>
-          캡 {formatUSD(team.base_cost_cap, true)}
+          Cap {formatUSD(team.base_cost_cap, true)}
         </div>
       </div>
     </Link>

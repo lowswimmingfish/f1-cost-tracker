@@ -11,7 +11,7 @@ interface Props {
 
 export function ExpenseTable({ expenses, showTeam = false, showRace = true, teams = {}, races = {} }: Props) {
   if (expenses.length === 0) {
-    return <p className="text-center py-8 text-sm" style={{ color: "#6b7280" }}>지출 데이터가 없습니다.</p>;
+    return <p className="text-center py-8 text-sm" style={{ color: "#6b7280" }}>No expense data available.</p>;
   }
 
   const sorted = [...expenses].sort((a, b) => {
@@ -24,12 +24,12 @@ export function ExpenseTable({ expenses, showTeam = false, showRace = true, team
       <table className="w-full text-sm">
         <thead>
           <tr style={{ backgroundColor: "rgba(255,255,255,0.03)", borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
-            {showRace && <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>레이스</th>}
-            {showTeam && <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>팀</th>}
-            <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>카테고리</th>
-            <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>설명</th>
-            <th className="text-right px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>금액</th>
-            <th className="text-center px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>출처</th>
+            {showRace && <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>Race</th>}
+            {showTeam && <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>Team</th>}
+            <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>Category</th>
+            <th className="text-left px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>Description</th>
+            <th className="text-right px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>Amount</th>
+            <th className="text-center px-4 py-3 font-medium text-xs uppercase tracking-wider" style={{ color: "#6b7280" }}>Source</th>
           </tr>
         </thead>
         <tbody>
@@ -52,15 +52,22 @@ export function ExpenseTable({ expenses, showTeam = false, showRace = true, team
                 </td>
               )}
               <td className="px-4 py-3">
-                <span
-                  className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs"
-                  style={{
-                    backgroundColor: CATEGORY_COLOR[e.category] + "25",
-                    color: CATEGORY_COLOR[e.category],
-                  }}
-                >
-                  {CATEGORY_LABEL[e.category] ?? e.category}
-                </span>
+                <div className="flex items-center gap-1 flex-wrap">
+                  <span
+                    className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs"
+                    style={{
+                      backgroundColor: CATEGORY_COLOR[e.category] + "25",
+                      color: CATEGORY_COLOR[e.category],
+                    }}
+                  >
+                    {CATEGORY_LABEL[e.category] ?? e.category}
+                  </span>
+                  {e.excluded_from_cap && (
+                    <span className="text-xs px-1.5 py-0.5 rounded-full" style={{ backgroundColor: "rgba(16,185,129,0.1)", color: "#10b981" }}>
+                      excl. cap
+                    </span>
+                  )}
+                </div>
               </td>
               <td className="px-4 py-3 text-xs max-w-xs" style={{ color: "#d1d5db" }}>
                 <span className="line-clamp-2">{e.description}</span>

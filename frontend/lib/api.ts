@@ -1,4 +1,4 @@
-import type { Expense, Race, RaceDetail, SeasonSummary, TeamDetail, TeamSummary, TimelineEntry } from "./types";
+import type { DriverComponentStatus, Expense, Race, RaceDetail, RollingForecastEntry, SeasonSummary, TeamDetail, TeamSummary, TeamVariance, TimelineEntry } from "./types";
 
 const BASE = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 
@@ -18,8 +18,11 @@ export const api = {
     const qs = params ? "?" + new URLSearchParams(params).toString() : "";
     return get<Expense[]>(`/api/expenses${qs}`);
   },
-  timeline:(teamId?: string)           => {
+  timeline: (teamId?: string) => {
     const qs = teamId ? `?team_id=${teamId}` : "";
     return get<TimelineEntry[]>(`/api/summary/timeline${qs}`);
   },
+  variance: () => get<TeamVariance[]>("/api/summary/variance"),
+  forecast: () => get<RollingForecastEntry[]>("/api/summary/forecast"),
+  componentUsage: () => get<DriverComponentStatus[]>("/api/component-usage"),
 };

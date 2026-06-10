@@ -13,27 +13,30 @@ export default async function RacesPage() {
 
   const today = new Date();
 
-  // 레이스별 총 지출
+  // Total spending per race
   const raceTotals: Record<string, number> = {};
   for (const e of expenses) {
     raceTotals[e.race_id] = (raceTotals[e.race_id] ?? 0) + e.amount;
   }
 
-  // 레이스별 최대 지출 팀
-  const raceTopTeam: Record<string, { name: string; color: string; amount: number }> = {};
+  // Top spending team per race (by team total)
   const teamMap = Object.fromEntries(teams.map((t) => [t.id, t]));
+  const raceTeamTotals: Record<string, Record<string, number>> = {};
   for (const e of expenses) {
-    const prev = raceTopTeam[e.race_id];
-    if (!prev || e.amount > prev.amount) {
-      const t = teamMap[e.team_id];
-      if (t) raceTopTeam[e.race_id] = { name: t.short_name, color: t.color, amount: e.amount };
-    }
+    if (!raceTeamTotals[e.race_id]) raceTeamTotals[e.race_id] = {};
+    raceTeamTotals[e.race_id][e.team_id] = (raceTeamTotals[e.race_id][e.team_id] ?? 0) + e.amount;
+  }
+  const raceTopTeam: Record<string, { name: string; color: string; amount: number }> = {};
+  for (const [raceId, teamTotals] of Object.entries(raceTeamTotals)) {
+    const [topTeamId, topAmount] = Object.entries(teamTotals).sort((a, b) => b[1] - a[1])[0];
+    const t = teamMap[topTeamId];
+    if (t) raceTopTeam[raceId] = { name: t.short_name, color: t.color, amount: topAmount };
   }
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold tracking-tight">2026 레이스 캘린더</h1>
-      <p className="text-sm" style={{ color: "#6b7280" }}>총 {races.length}라운드 · 스프린트 {races.filter((r) => r.has_sprint).length}개</p>
+      <h1 className="text-2xl font-bold tracking-tight">2026 Race Calendar</h1>
+      <p className="text-sm" style={{ color: "#6b7280" }}>{races.length} rounds total · {races.filter((r) => r.has_sprint).length} sprint weekends</p>
 
       <div className="space-y-2">
         {races.map((race) => {
@@ -53,15 +56,15 @@ export default async function RacesPage() {
                   opacity: isDone ? 1 : 0.7,
                 }}
               >
-                {/* 라운드 번호 */}
+                {/* Round number */}
                 <span className="font-mono text-xs w-8 text-center flex-shrink-0" style={{ color: "#6b7280" }}>
                   R{race.round.toString().padStart(2, "0")}
                 </span>
 
-                {/* 국기 */}
+                {/* Flag */}
                 <span className="text-xl flex-shrink-0">{countryFlag(race.country)}</span>
 
-                {/* 레이스명 */}
+                {/* Race name */}
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">
                     <p className="font-semibold text-sm truncate">{race.name}</p>
@@ -74,17 +77,17 @@ export default async function RacesPage() {
                   <p className="text-xs truncate" style={{ color: "#6b7280" }}>{race.circuit}</p>
                 </div>
 
-                {/* 날짜 */}
+                {/* Date */}
                 <div className="text-right flex-shrink-0">
                   <p className="text-xs" style={{ color: "#9ca3af" }}>
-                    {new Date(race.date).toLocaleDateString("ko-KR", { month: "short", day: "numeric" })}
+                    {new Date(race.date).toLocaleDateString("en-GB", { month: "short", day: "numeric" })}
                   </p>
                   {isDone && total > 0 && (
                     <p className="font-mono text-xs font-semibold mt-0.5">{formatUSD(total, true)}</p>
                   )}
                 </div>
 
-                {/* 최대 지출 팀 (완료된 레이스만) */}
+                {/* Top spending team (completed races only) */}
                 {isDone && topTeam && (
                   <div className="flex items-center gap-1.5 flex-shrink-0 w-20 justify-end">
                     <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: topTeam.color }} />
@@ -92,12 +95,12 @@ export default async function RacesPage() {
                   </div>
                 )}
 
-                {/* 상태 뱃지 */}
+                {/* Status badge */}
                 <div className="flex-shrink-0">
                   {isDone ? (
-                    <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(34,197,94,0.1)", color: "#4ade80" }}>완료</span>
+                    <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(34,197,94,0.1)", color: "#4ade80" }}>Done</span>
                   ) : (
-                    <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.05)", color: "#6b7280" }}>예정</span>
+                    <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.05)", color: "#6b7280" }}>Upcoming</span>
                   )}
                 </div>
               </div>

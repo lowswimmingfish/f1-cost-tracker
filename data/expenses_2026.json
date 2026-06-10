@@ -5,7 +5,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -14,7 +14,7 @@
     "race_id": "r01",
     "category": "crash_damage",
     "amount": 650000,
-    "description": "Australian GP - Verstappen Q1 Turn 1 스핀 충돌, 플로어 교체",
+    "description": "Australian GP - Verstappen Q1 Turn 1 spin crash, floor replacement",
     "source": "reported"
   },
   {
@@ -23,7 +23,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -32,7 +32,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Australian GP - 기본 레이스 운영비 (Antonelli 우승)",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -41,7 +41,7 @@
     "race_id": "r01",
     "category": "crash_damage",
     "amount": 800000,
-    "description": "Australian GP - Antonelli FP3 Turn 2 고속 배리어 충돌, Q1 전 긴급 수리",
+    "description": "Australian GP - Antonelli FP3 Turn 2 high-speed barrier crash, emergency repair before Q1",
     "source": "reported"
   },
   {
@@ -50,7 +50,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -59,7 +59,7 @@
     "race_id": "r01",
     "category": "crash_damage",
     "amount": 1200000,
-    "description": "Australian GP - Piastri 출발 전 Turn 4 파워 서지로 충돌 (DNS), 차체 전면 수리",
+    "description": "Australian GP - Piastri Turn 4 power surge crash before start (DNS), full front-end repair",
     "source": "reported"
   },
   {
@@ -68,7 +68,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 4000000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -77,7 +77,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -86,7 +86,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -95,7 +95,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -104,7 +104,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 3600000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -113,7 +113,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Australian GP - 기본 레이스 운영비",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -122,7 +122,7 @@
     "race_id": "r01",
     "category": "race_operations",
     "amount": 3500000,
-    "description": "Australian GP - 기본 레이스 운영비 (데뷔 시즌 첫 레이스)",
+    "description": "Australian GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -131,7 +131,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -140,7 +140,7 @@
     "race_id": "r02",
     "category": "power_unit",
     "amount": 1800000,
-    "description": "Chinese GP - Verstappen 냉각계통 결함으로 리타이어, PU 점검 및 교체",
+    "description": "Chinese GP - Verstappen retirement due to cooling system failure, PU inspection and replacement",
     "source": "reported"
   },
   {
@@ -149,7 +149,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -158,7 +158,7 @@
     "race_id": "r02",
     "category": "power_unit",
     "amount": 2400000,
-    "description": "Chinese GP - Norris + Piastri 전기계통 고장 더블 DNS, McLaren 역사상 최초 더블 DNS (2025 이후)",
+    "description": "Chinese GP - Norris + Piastri Mercedes battery failure double DNS, McLaren first double DNS in over 20 years",
     "source": "reported"
   },
   {
@@ -167,7 +167,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 4000000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -175,8 +175,8 @@
     "team_id": "aston_martin",
     "race_id": "r02",
     "category": "power_unit",
-    "amount": 1200000,
-    "description": "Chinese GP - Stroll Lap 10 리타이어 (배터리 고장), Alonso Lap 32 리타이어 (과도한 진동), Honda PU 수리",
+    "amount": 1600000,
+    "description": "Chinese GP - Stroll Lap 10 retirement (battery failure), Alonso Lap 33 retirement (Honda battery vibration damage), Honda ES repair",
     "source": "reported"
   },
   {
@@ -185,7 +185,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -194,7 +194,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -203,7 +203,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -212,7 +212,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -221,7 +221,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -230,7 +230,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 3600000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -239,7 +239,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -248,7 +248,7 @@
     "race_id": "r02",
     "category": "race_operations",
     "amount": 3500000,
-    "description": "Chinese GP - 기본 레이스 운영비",
+    "description": "Chinese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -257,7 +257,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -266,7 +266,7 @@
     "race_id": "r03",
     "category": "crash_damage",
     "amount": 2100000,
-    "description": "Japanese GP - Bearman(Haas) 50G 대형 충돌 (Colapinto Alpine 추돌, Lap 22), 차체 전면 파손",
+    "description": "Japanese GP - Bearman (Haas) heavy 50G crash at Spoon Curve (avoidance of Colapinto, Lap 22), full chassis front damage",
     "source": "reported"
   },
   {
@@ -275,17 +275,8 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
-  },
-  {
-    "id": "e032",
-    "team_id": "alpine",
-    "race_id": "r03",
-    "category": "crash_damage",
-    "amount": 900000,
-    "description": "Japanese GP - Colapinto Bearman 추돌 피해 수리",
-    "source": "reported"
   },
   {
     "id": "e033",
@@ -293,7 +284,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -302,7 +293,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -311,7 +302,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -320,7 +311,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -329,7 +320,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 4000000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -338,7 +329,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -347,7 +338,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 3600000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -356,7 +347,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -365,7 +356,7 @@
     "race_id": "r03",
     "category": "race_operations",
     "amount": 3500000,
-    "description": "Japanese GP - 기본 레이스 운영비",
+    "description": "Japanese GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -374,7 +365,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 3500000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -382,8 +373,8 @@
     "team_id": "red_bull",
     "race_id": "r04",
     "category": "crash_damage",
-    "amount": 1300000,
-    "description": "Miami GP - Hadjar(Red Bull) Turn 13 벽 충돌 Lap 5, 프론트 서스펜션 파손",
+    "amount": 850000,
+    "description": "Miami GP - Hadjar (Red Bull) Turn 13 wall crash Lap 6 (kerb clip), front suspension damage",
     "source": "reported"
   },
   {
@@ -392,7 +383,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -400,8 +391,8 @@
     "team_id": "alpine",
     "race_id": "r04",
     "category": "crash_damage",
-    "amount": 1260000,
-    "description": "Miami GP - Gasly Lawson 접촉 후 공중 뒤집힘 Lap 6 ($960k) + Colapinto 추가 손상 ($260k+α)",
+    "amount": 2100000,
+    "description": "Miami GP - Gasly airborne flip after Lawson contact Lap 6 ($1,800k) + Colapinto Lap 1 collision with Hamilton aero damage ($300k)",
     "source": "reported"
   },
   {
@@ -410,7 +401,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 3800000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -419,7 +410,7 @@
     "race_id": "r04",
     "category": "crash_damage",
     "amount": 600000,
-    "description": "Miami GP - Lawson Gasly 접촉으로 기어박스 손상 리타이어",
+    "description": "Miami GP - Lawson gearbox failure under braking caused contact with Gasly, car retired (stewards ruled mechanical failure)",
     "source": "reported"
   },
   {
@@ -428,7 +419,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -437,8 +428,17 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
+  },
+  {
+    "id": "e049b",
+    "team_id": "ferrari",
+    "race_id": "r04",
+    "category": "crash_damage",
+    "amount": 950000,
+    "description": "Miami GP - Hamilton Lap 1 collision with Colapinto (Alpine), severe aero damage (front wing + floor), race-ruining but finished",
+    "source": "reported"
   },
   {
     "id": "e050",
@@ -446,7 +446,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -455,7 +455,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 4200000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -464,7 +464,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 4000000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -473,7 +473,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -482,7 +482,7 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 3600000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
   },
   {
@@ -491,7 +491,151 @@
     "race_id": "r04",
     "category": "race_operations",
     "amount": 3700000,
-    "description": "Miami GP - 기본 레이스 운영비",
+    "description": "Miami GP - Base race operations",
     "source": "estimated"
+  },
+  {
+    "id": "e056",
+    "team_id": "red_bull",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 4200000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e057",
+    "team_id": "ferrari",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 4200000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e058",
+    "team_id": "mercedes",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 4200000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e059",
+    "team_id": "mclaren",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 4200000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e060",
+    "team_id": "aston_martin",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 4000000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e061",
+    "team_id": "alpine",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 3800000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e062",
+    "team_id": "williams",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 3700000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e063",
+    "team_id": "racing_bulls",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 3800000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e064",
+    "team_id": "haas",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 3600000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e065",
+    "team_id": "audi",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 3700000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e066",
+    "team_id": "cadillac",
+    "race_id": "r05",
+    "category": "race_operations",
+    "amount": 3500000,
+    "description": "Canadian GP - Base race operations",
+    "source": "estimated"
+  },
+  {
+    "id": "e067",
+    "team_id": "williams",
+    "race_id": "r05",
+    "category": "crash_damage",
+    "amount": 480000,
+    "description": "Canadian GP - Albon knocked out of race by Piastri (McLaren) at hairpin Lap 13, suspension/rear bodywork damage",
+    "source": "reported"
+  },
+  {
+    "id": "e068",
+    "team_id": "mercedes",
+    "race_id": "r05",
+    "category": "power_unit",
+    "amount": 1800000,
+    "description": "Canadian GP - Russell PU failure retirement from race lead Lap 30, power unit replacement",
+    "source": "reported"
+  },
+  {
+    "id": "e069",
+    "team_id": "mclaren",
+    "race_id": "r05",
+    "category": "power_unit",
+    "amount": 380000,
+    "description": "Canadian GP - Norris gearbox failure retirement (mechanical, not crash)",
+    "source": "reported"
+  },
+  {
+    "id": "e070",
+    "team_id": "cadillac",
+    "race_id": "r05",
+    "category": "crash_damage",
+    "amount": 320000,
+    "description": "Canadian GP - Perez suspension failure retirement (mechanical, not crash)",
+    "source": "reported"
+  },
+  {
+    "id": "e071",
+    "team_id": "aston_martin",
+    "race_id": "r05",
+    "category": "crash_damage",
+    "amount": 650000,
+    "description": "Canadian GP - Alonso sprint qualifying late crash damage",
+    "source": "reported"
   }
 ]

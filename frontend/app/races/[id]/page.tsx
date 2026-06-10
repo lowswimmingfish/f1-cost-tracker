@@ -19,14 +19,14 @@ export default async function RaceDetailPage({ params }: { params: Promise<{ id:
   const teamMap = Object.fromEntries(teams.map((t) => [t.id, t]));
   const teamNames = Object.fromEntries(teams.map((t) => [t.id, t.short_name]));
 
-  // 팀별 지출 합계
+  // Per-team spending totals
   const teamTotals: Record<string, number> = {};
   for (const e of race.expenses) {
     teamTotals[e.team_id] = (teamTotals[e.team_id] ?? 0) + e.amount;
   }
   const sortedTeams = Object.entries(teamTotals).sort((a, b) => b[1] - a[1]);
 
-  // 카테고리별 합계
+  // Category totals
   const catTotals: Record<string, number> = {};
   for (const e of race.expenses) {
     catTotals[e.category] = (catTotals[e.category] ?? 0) + e.amount;
@@ -37,14 +37,14 @@ export default async function RaceDetailPage({ params }: { params: Promise<{ id:
 
   return (
     <div className="space-y-8">
-      {/* 브레드크럼 */}
+      {/* Breadcrumb */}
       <nav className="text-sm" style={{ color: "#6b7280" }}>
-        <Link href="/races" className="hover:text-white transition-colors">레이스</Link>
+        <Link href="/races" className="hover:text-white transition-colors">Races</Link>
         <span className="mx-2">/</span>
         <span style={{ color: "#f1f5f9" }}>{race.name}</span>
       </nav>
 
-      {/* 헤더 */}
+      {/* Header */}
       <div className="flex items-start gap-4">
         <span className="text-4xl">{countryFlag(race.country)}</span>
         <div>
@@ -55,42 +55,42 @@ export default async function RaceDetailPage({ params }: { params: Promise<{ id:
             </span>
             {race.has_sprint && (
               <span className="text-sm px-2 py-0.5 rounded" style={{ backgroundColor: "rgba(251,191,36,0.15)", color: "#fbbf24" }}>
-                스프린트 주말
+                Sprint weekend
               </span>
             )}
             {isDone ? (
-              <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(34,197,94,0.1)", color: "#4ade80" }}>완료</span>
+              <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(34,197,94,0.1)", color: "#4ade80" }}>Done</span>
             ) : (
-              <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.05)", color: "#6b7280" }}>예정</span>
+              <span className="text-xs px-2 py-0.5 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.05)", color: "#6b7280" }}>Upcoming</span>
             )}
           </div>
           <p className="text-sm mt-1" style={{ color: "#6b7280" }}>
-            {race.circuit} · {new Date(race.date).toLocaleDateString("ko-KR", { year: "numeric", month: "long", day: "numeric" })}
+            {race.circuit} · {new Date(race.date).toLocaleDateString("en-GB", { year: "numeric", month: "long", day: "numeric" })}
           </p>
         </div>
       </div>
 
       {isDone && race.expenses.length > 0 ? (
         <>
-          {/* 요약 카드 */}
+          {/* Summary cards */}
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             <div className="rounded-xl p-4 border" style={{ backgroundColor: "rgba(255,255,255,0.03)", borderColor: "rgba(255,255,255,0.07)" }}>
-              <p className="text-xs mb-1" style={{ color: "#6b7280" }}>총 기록 지출</p>
+              <p className="text-xs mb-1" style={{ color: "#6b7280" }}>Total recorded spending</p>
               <p className="text-xl font-bold font-mono">{formatUSD(totalSpent, true)}</p>
             </div>
             <div className="rounded-xl p-4 border" style={{ backgroundColor: "rgba(255,255,255,0.03)", borderColor: "rgba(255,255,255,0.07)" }}>
-              <p className="text-xs mb-1" style={{ color: "#6b7280" }}>지출 항목 수</p>
-              <p className="text-xl font-bold">{race.expenses.length}건</p>
+              <p className="text-xs mb-1" style={{ color: "#6b7280" }}>Expense line items</p>
+              <p className="text-xl font-bold">{race.expenses.length}</p>
             </div>
             <div className="rounded-xl p-4 border" style={{ backgroundColor: "rgba(255,255,255,0.03)", borderColor: "rgba(255,255,255,0.07)" }}>
-              <p className="text-xs mb-1" style={{ color: "#6b7280" }}>지출 팀 수</p>
-              <p className="text-xl font-bold">{sortedTeams.length}팀</p>
+              <p className="text-xs mb-1" style={{ color: "#6b7280" }}>Teams with spending</p>
+              <p className="text-xl font-bold">{sortedTeams.length}</p>
             </div>
           </div>
 
-          {/* 팀별 지출 바 */}
+          {/* Per-team spending bars */}
           <section>
-            <h2 className="text-base font-semibold mb-4">팀별 지출</h2>
+            <h2 className="text-base font-semibold mb-4">Spending by team</h2>
             <div className="space-y-2">
               {sortedTeams.map(([tid, amt]) => {
                 const team = teamMap[tid];
@@ -112,9 +112,9 @@ export default async function RaceDetailPage({ params }: { params: Promise<{ id:
             </div>
           </section>
 
-          {/* 카테고리별 */}
+          {/* By category */}
           <section>
-            <h2 className="text-base font-semibold mb-4">카테고리별 지출</h2>
+            <h2 className="text-base font-semibold mb-4">Spending by category</h2>
             <div className="flex flex-wrap gap-2">
               {Object.entries(catTotals).sort((a, b) => b[1] - a[1]).map(([cat, amt]) => (
                 <div key={cat} className="flex items-center gap-2 px-3 py-2 rounded-lg border" style={{ borderColor: "rgba(255,255,255,0.07)", backgroundColor: "rgba(255,255,255,0.02)" }}>
@@ -126,16 +126,16 @@ export default async function RaceDetailPage({ params }: { params: Promise<{ id:
             </div>
           </section>
 
-          {/* 지출 내역 테이블 */}
+          {/* Expense detail table */}
           <section>
-            <h2 className="text-base font-semibold mb-4">지출 내역</h2>
+            <h2 className="text-base font-semibold mb-4">Expense detail</h2>
             <ExpenseTable expenses={race.expenses} showRace={false} showTeam teams={teamNames} />
           </section>
         </>
       ) : (
         <div className="text-center py-20" style={{ color: "#6b7280" }}>
           <p className="text-4xl mb-4">🏎</p>
-          <p>{isDone ? "이 레이스의 지출 데이터가 없습니다." : "아직 진행되지 않은 레이스입니다."}</p>
+          <p>{isDone ? "No spending data for this race." : "This race has not taken place yet."}</p>
         </div>
       )}
     </div>

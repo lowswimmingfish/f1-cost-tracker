@@ -18,7 +18,7 @@ export function CostCapBar({ spent, cap, color, showLabels = true }: Props) {
     <div className="w-full space-y-1">
       {showLabels && (
         <div className="flex justify-between text-xs" style={{ color: "#9ca3af" }}>
-          <span>지출 {formatUSD(spent, true)}</span>
+          <span>Spent {formatUSD(spent, true)}</span>
           <span className={danger ? "text-red-400" : warning ? "text-orange-400" : ""}>
             {pct.toFixed(1)}%
           </span>
@@ -32,7 +32,7 @@ export function CostCapBar({ spent, cap, color, showLabels = true }: Props) {
       </div>
       {showLabels && (
         <div className="text-right text-xs" style={{ color: "#6b7280" }}>
-          잔액 {formatUSD(cap - spent, true)}
+          Remaining {formatUSD(cap - spent, true)}
         </div>
       )}
     </div>

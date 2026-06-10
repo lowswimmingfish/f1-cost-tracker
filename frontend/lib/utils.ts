@@ -11,12 +11,12 @@ export function formatUSD(amount: number, compact = false): string {
 }
 
 export const CATEGORY_LABEL: Record<string, string> = {
-  race_operations: "레이스 운영비",
-  crash_damage:    "충돌/손상",
-  power_unit:      "파워유닛",
-  aero_development:"공력 개발",
-  logistics:       "물류",
-  personnel:       "인건비",
+  race_operations: "Race operations",
+  crash_damage:    "Crash damage",
+  power_unit:      "Power unit",
+  aero_development:"Aero development",
+  logistics:       "Logistics",
+  personnel:       "Personnel",
 };
 
 export const CATEGORY_COLOR: Record<string, string> = {
@@ -29,9 +29,9 @@ export const CATEGORY_COLOR: Record<string, string> = {
 };
 
 export const SOURCE_LABEL: Record<string, string> = {
-  official:  "공식",
-  reported:  "보도",
-  estimated: "추정",
+  official:  "Official",
+  reported:  "Reported",
+  estimated: "Estimated",
 };
 
 export const SOURCE_COLOR: Record<string, string> = {

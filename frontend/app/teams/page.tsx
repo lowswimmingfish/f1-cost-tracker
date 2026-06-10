@@ -9,7 +9,7 @@ import type { Expense } from "@/lib/types";
 export default async function TeamsPage() {
   const [teams, expenses] = await Promise.all([api.teams(), api.expenses()]);
 
-  // 팀별 카테고리 breakdown
+  // Per-team category breakdown
   const breakdown: Record<string, Record<string, number>> = {};
   for (const e of expenses) {
     if (!breakdown[e.team_id]) breakdown[e.team_id] = {};
@@ -18,7 +18,7 @@ export default async function TeamsPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold tracking-tight">팀별 예산</h1>
+      <h1 className="text-2xl font-bold tracking-tight">Team Budgets</h1>
 
       <div className="space-y-3">
         {teams.map((team, i) => {
@@ -32,7 +32,7 @@ export default async function TeamsPage() {
                 style={{ backgroundColor: "rgba(255,255,255,0.02)", borderColor: "rgba(255,255,255,0.07)", borderLeftColor: team.color, borderLeftWidth: "3px" }}
               >
                 <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-                  {/* 순위 + 팀명 */}
+                  {/* Rank + team name */}
                   <div className="flex items-center gap-3 sm:w-52 flex-shrink-0">
                     <span className="text-sm font-mono w-6 text-center" style={{ color: "#6b7280" }}>#{i + 1}</span>
                     <div className="w-2.5 h-2.5 rounded-full flex-shrink-0" style={{ backgroundColor: team.color }} />
@@ -42,24 +42,24 @@ export default async function TeamsPage() {
                     </div>
                   </div>
 
-                  {/* 프로그레스 바 */}
+                  {/* Progress bar */}
                   <div className="flex-1">
                     <CostCapBar spent={team.total_spent} cap={team.base_cost_cap} color={team.color} />
                   </div>
 
-                  {/* 숫자 */}
+                  {/* Numbers */}
                   <div className="flex items-center gap-6 sm:w-56 flex-shrink-0 text-right">
                     <div>
-                      <p className="text-xs" style={{ color: "#6b7280" }}>지출</p>
+                      <p className="text-xs" style={{ color: "#6b7280" }}>Spending</p>
                       <p className="font-mono font-semibold text-sm">{formatUSD(team.total_spent, true)}</p>
                     </div>
                     <div>
-                      <p className="text-xs" style={{ color: "#6b7280" }}>잔액</p>
+                      <p className="text-xs" style={{ color: "#6b7280" }}>Remaining</p>
                       <p className="font-mono font-semibold text-sm">{formatUSD(team.remaining, true)}</p>
                     </div>
                     {topCat && (
                       <div>
-                        <p className="text-xs" style={{ color: "#6b7280" }}>최다 항목</p>
+                        <p className="text-xs" style={{ color: "#6b7280" }}>Top category</p>
                         <span
                           className="text-xs px-1.5 py-0.5 rounded"
                           style={{ backgroundColor: CATEGORY_COLOR[topCat[0]] + "25", color: CATEGORY_COLOR[topCat[0]] }}

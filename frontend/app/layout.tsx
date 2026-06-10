@@ -46,12 +46,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </header>
 
+        {/* Disclaimer banner */}
+        <div className="border-b text-xs px-4 py-2 flex items-center justify-center gap-2" style={{ borderColor: "rgba(251,191,36,0.2)", backgroundColor: "rgba(251,191,36,0.06)", color: "#a3a3a3" }}>
+          <span style={{ color: "#fbbf24" }}>⚠</span>
+          <span>이 사이트의 모든 비용 수치는 <strong style={{ color: "#d1d5db" }}>추정치</strong>입니다. 실제 팀 지출 데이터는 비공개이며, 공개된 사고 정보와 업계 단가를 기반으로 산출된 값입니다. 투자·분석 목적으로 사용하지 마세요.</span>
+        </div>
+
         <main className="flex-1 max-w-7xl mx-auto w-full px-4 py-8">
           {children}
         </main>
 
         <footer className="border-t text-center text-xs py-4" style={{ borderColor: "rgba(255,255,255,0.07)", color: "#6b7280" }}>
-          Data sources: FIA official announcements, press reports, estimated figures · 2026 F1 Season
+          추정치 기반 데이터 · FIA 공식 발표 및 언론 보도 참고 · 2026 F1 Season
         </footer>
         <Analytics />
       </body>
